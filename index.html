@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emergency Go Bag</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4ff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #b30000;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .main-image {
+      flex: 1;
+      max-width: 33%;
+      height: auto;
+      aspect-ratio: 3 / 2;
+      object-fit: contain;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    p {
+      font-size: 1.3em;
+      color: #333;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .item-row {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    .item-box {
+      flex: 0 0 auto;
+      width: 220px;
+      background-color: #fff5f5;
+      border-left: 8px solid #b30000;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      font-size: 1em;
+      color: #24292e;
+      text-align: left;
+      transition: transform 0.2s ease;
+    }
+
+    .item-box:hover {
+      transform: scale(1.02);
+      background-color: #ffecec;
+    }
+
+    .item-title {
+      font-weight: bold;
+      font-size: 1.1em;
+      margin-bottom: 10px;
+      color: #b30000;
+    }
+
+    footer {
+      background-color: #24292e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      .image-row {
+        flex-direction: column;
+      }
+      .main-image {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Emergency Go Bag</h1>
+  </header>
+
+  <main>
+    <div class="image-row">
+      <img class="main-image" src="https://media.tenor.com/asHeg6zpxTgAAAAM/hodhodaa.gif" alt="Funny GIF" />
+      <img class="main-image" src="https://hips.hearstapps.com/hmg-prod/images/image0-1-68015305763e4.gif?resize=980:*" alt="Go Bag Essentials" />
+      <img class="main-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6G72jzyEU2qnwygOQdBKXKIKvlIeIOqU-kw&s" alt="Random Image" />
+    </div>
+
+    <p>
+      An emergency go bag is a portable kit filled with essential items you may need in a crisis. Whether it's a natural disaster, evacuation, or power outage, having a well-stocked go bag ensures you're ready to act quickly and stay safe. Below are the key items every go bag should include:
+    </p>
+
+    <div class="item-row">
+      <div class="item-box">
+        <div class="item-title">🧥 Extra Clothes</div>
+        Pack lightweight, weather-appropriate clothing for 2–3 days including underwear, socks, and a jacket.
+      </div>
+      <div class="item-box">
+        <div class="item-title">💧 Water</div>
+        Store at least one gallon per person per day for drinking and sanitation.
+      </div>
+      <div class="item-box">
+        <div class="item-title">🔦 Flashlight & Whistle</div>
+        A battery-powered flashlight helps you navigate in the dark.
+      </div>
+      <div class="item-box">
+        <div class="item-title">🩹 First Aid Kit</div>
+        Include bandages, antiseptic wipes, pain relievers, and personal medications.
+      </div>
+      <div class="item-box">
+        <div class="item-title">🥫 Canned Food</div>
+        Choose non-perishable items like canned beans, tuna, granola bars, and dried fruit.
+      </div>
+      <div class="item-box">
+        <div class="item-title">🔪 Pocket Knife</div>
+        A multi-tool or pocket knife is useful for basic survival tasks.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Go Bag Guide. Stay prepared, stay safe.
+  </footer>
+</body>
+</html>
